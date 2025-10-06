@@ -1,0 +1,396 @@
+<html>
+    <head>
+        <title>Little Story of Dewi</title>
+            <style>
+                body {
+                    background-color: lightskyblue;
+                    margin: 0;
+                    padding: 0;
+                    display: flex; /* Mengaktifkan Flexbox pada body */
+                    flex-direction: column;
+                    justify-content: center; /* Menengahkan secara horizontal */
+                    align-items: center; /* Ini yang menengahkan konten secara horizontal */
+                    min-height: 90vh;
+                    scroll-behavior: smooth;
+                }
+
+                .judul{
+                    width: 650px;
+                    height: 260px;
+                    padding: 0px;
+                    margin-top: 10px;
+                    margin-bottom: 5px;
+                    border-radius: 0;
+                    align-items: center;
+                    /*box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Efek bayangan */
+                    /*transition: transform 0.3s ease-in-out; /*Animasi saat hover */
+                }
+
+                /*.judul:hover {
+                    /*transform: scale(1.05); /* Memperbesar gambar saat di-hover */
+                /*}*/
+
+                .uni{
+                    position: relative;
+                    width: 100%;
+                }
+
+                .uni img{
+                    width: 1280px;
+                    height: 300px;
+                    padding: 0px;
+                    margin-top: 0px;
+                    margin-bottom: 10px;
+                    display: block;
+                }
+
+                .uni-teks{
+                    position: absolute;
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%, -50%);
+                    color: white;
+                    text-align: center;
+                    width: 80%;
+                    text-shadow: 2px 2px 4px #000000;
+                }
+
+                .uni-teks h2{
+                    font-size: 30px;
+                    text-align: center;
+                    margin-top: 0px;
+                }
+
+                .uni-teks p{
+                    font-size: 19px;
+                    text-align: justify;
+                    margin-left: 250px;
+                    margin-right: 0px;
+                }
+
+                .uni-teks b{
+                    color: lightgoldenrodyellow;
+                }
+
+                .uni-teks a{
+                    color: lightcoral;
+                }
+
+                .uni-teks a:visited{
+                    color: lightgoldenrodyellow;
+                }
+
+                .uni-teks a:hover {
+                    color: lightsalmon;
+                }
+
+                .sports{
+                    position: relative;
+                    width: 100%;
+                }
+
+                .sports img{
+                    width: 1280px;
+                    height: 300px;
+                    padding: 0px;
+                    margin-top: 10px;
+                    margin-bottom: 10px;
+                    display: block;
+                }
+
+                .sports-teks{
+                    position: absolute;
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%, -50%);
+                    color: white;
+                    text-align: center;
+                    width: 80%;
+                    text-shadow: 2px 2px 4px #000000;
+                }
+
+                .sports-teks p{
+                    font-size: 19px;
+                    text-align: justify;
+                    margin-left: 0px;
+                    margin-right: 320px;
+                }
+
+                .sports-teks ul{
+                    font-size: 19px;
+                    text-align: left;
+                    margin-left: 0px;
+                }
+
+                .sports-teks b{
+                    color: lightsalmon;
+                }
+
+                .ministry{
+                    position: relative;
+                    width: 100%;
+                }
+
+                .ministry img{
+                    width: 1280px;
+                    height: 300px;
+                    padding: 0px;
+                    margin-top: 10px;
+                    margin-bottom: 10px;
+                    display: block;
+                }
+
+                .ministry-teks{
+                    position: absolute;
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%, -50%);
+                    color: white;
+                    text-align: center;
+                    width: 80%;
+                    text-shadow: 2px 2px 4px #000000;
+                }
+
+                .ministry-teks p{
+                    font-size: 19px;
+                    text-align: justify;
+                    margin-left: 390px;
+                    margin-right: -50px;
+                }
+
+                .ministry-teks ul{
+                    font-size: 19px;
+                    text-align: left;
+                    margin-left: 390px;
+                }
+
+                .ministry-teks b{
+                    color: lightgoldenrodyellow
+                }
+                
+                .food{
+                    position: relative;
+                    width: 100%;
+                }
+
+                .food img{
+                    width: 1280px;
+                    height: 300px;
+                    padding: 0px;
+                    margin-top: 10px;
+                    margin-bottom: 10px;
+                    display: block;
+                }
+
+                .food-teks{
+                    position: absolute;
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%, -50%);
+                    color: white;
+                    text-align: center;
+                    width: 80%;
+                    text-shadow: 2px 2px 4px #000000;
+                }
+
+                .food-teks p{
+                    font-size: 19px;
+                    text-align: justify;
+                    margin-left: -50px;
+                    margin-right: 350px;
+                }
+
+                .food-teks b{
+                    color: lightsalmon;
+                }
+
+                .funfact{
+                    position: relative;
+                    width: 100%;
+                }
+
+                .funfact img{
+                    width: 1280px;
+                    height: 300px;
+                    padding: 0px;
+                    margin-top: 10px;
+                    display: block;
+                }
+
+                .funfact-teks{
+                    position: absolute;
+                    top: 50%;
+                    left: 50%;
+                    transform: translate(-50%, -50%);
+                    color: white;
+                    text-align: center;
+                    width: 80%;
+                    text-shadow: 2px 2px 4px #000000;
+                }
+
+                .funfact-teks p{
+                    font-size: 19px;
+                    text-align: justify;
+                    margin-left: 320px;
+                    margin-right: 90px;
+                }
+
+                .funfact-teks ol{
+                    font-size: 19px;
+                    text-align: left;
+                    margin-left: 320px;
+                    margin-right: 100px;
+                }
+
+                .funfact-teks b{
+                    color: lightgoldenrodyellow;
+                }
+
+                .navbar {
+                    width: 100%;
+                    background-color: rgb(17, 54, 124);
+                    box-shadow: 0px 4px 6px rgba(0,0,0,0.2);
+                    position: sticky; /* biar nempel di atas saat di-scroll */
+                    top: 0;
+                    z-index: 1000;
+                }
+
+                .navbar ul {
+                    list-style: none;
+                    margin-bottom: 20px;
+                    padding: 0px;
+                    display: flex;
+                    justify-content: center;
+                    gap: 25px;
+                }
+
+                .navbar ul li {
+                    display: inline;
+                }
+
+                .navbar ul li a {
+                    text-decoration: none;
+                    color: white;
+                    font-size: 18px;
+                    font-weight: bold;
+                    padding: 8px 14px;
+                    border-radius: 8px;
+                    transition: 0.3s;
+                }
+
+                .navbar ul li a:hover {
+                    background-color: lightgoldenrodyellow;
+                    color: black;
+                }
+
+            </style>
+    </head>
+    <body bgcolor="lightblue">
+        
+        <!-- Navbar -->
+        <nav class="navbar">
+            <ul>
+                <li><a href="page.html">🏠 Home</a></li>
+                <li><a href="schedule.html">📅 Jadwal Kuliah</a></li>
+                <li><a href="#uni">🧸 About Me</a></li>
+                <li><a href="#sports">⚽ Olahraga</a></li>
+                <li><a href="#ministry">⛪ Ministry</a></li>
+                <li><a href="#food">🍛 Food</a></li>
+                <li><a href="#funfact">🎉 Fun Fact</a></li>
+            </ul>
+        </nav>
+
+        <img src="Frame 3 (3) (1).png" alt="Judul" class="judul">
+        
+        <div id="uni" class="uni">
+            <img src="Frame 4 (3).png" alt="Uni LIfe">
+                <div class="uni-teks">
+                    <p>Hallo Semuaa, perkenalkan namaku <b text-color="red">Dewi Fortuna Halim</b>, biasanya dipanggil <b>Wiwi</b>.
+                        <br><br>
+                       Saat ini, aku sedang menempuh pendidikan <b>Sarjana</b> di <b>Universitas Sumatera Utara</b> dengan program studi <b>Ilmu Komputer Semester ke-3</b>.
+                       <br><br>
+                       Ga kerasa sudah setahun aja nih menjadi bagian dari PTN Top di Sumatera, oiya lupa infokan bahwa diriku anak stambuk 24 loh, dengan NIM <b>241401066</b> dan aku 
+                       juga merupakan bagian dari kelas yang kece abis yaitu <b>KOM C</b>
+                       <br><br>
+                       Kepo dengan 
+                       <a href="schedule.html" target="_blank">schedule</a>
+                        perkuliahanku?</p>
+                </div>
+        </div>
+
+        <div id="sports" class="sports">
+            <img src="Frame 5 (1).png" alt="Sports">
+                <div class="sports-teks">
+                    <p>Selain sibuk mengejar masa depan, aku juga seneng banget dengan yang namanya <b>Olahraga</b>.
+                        Karena bagiku, olahraga <b>make me feels happy and healthy at the same time</b> dan olahraga favoriteku adalah
+                    
+                    <ul>
+                        <li>Berenang</li>
+                        <li>Sepedaan</li>
+                        <li>Lari</li>
+                        <li>Tennis</li>
+                    </ul></p>
+                </div>
+        </div>
+        
+        <div id="ministry" class="ministry">
+            <img src="Frame 6 (1).png" alt="Ministry">
+                <div class="ministry-teks">
+                    <p>Despite all the hecticness in life dari senin sampe jumat, <b>weekend-ku akan selalu aku habiskan dengan 
+                        melayani di gereja atau family time</b>. Di gereja aku aktif dalam berbagai pelayanan (ministry) seperti
+
+                        <ul>
+                            <li>Data Ministry</li>
+                            <li>Greeter</li>
+                            <li>Welcome Home Lounge (WHL)</li>
+                        </ul></p>
+                </div>
+        </div>
+        
+        <div id="food" class="food">
+            <img src="Frame 7.png" alt="Food">
+                <div class="food-teks">
+                    <p>Kebanyakan orang yang suka olahraga biasanya akan jaga makan, tapi kalau aku sih kebalikannya. 
+                       Soalnya aku seneng banget <b>hunting makanan enak</b>, terutama <b>Chicken Curry Katsu (my favorite food)</b>.</p>
+                </div>
+        </div>
+
+        <div id="funfact" class="funfact">
+            <img src="Frame 8.png" alt="Fun Fact">
+                <div class="funfact-teks">
+                    <p>Aku punya beberapa <b>FUN FACT</b> nih, penasaran ga?
+                        <ol>
+                            <li><b>Dog Lovers</b>, dan punya seekor doggy <b>Dachshund</b></li>
+                            <li>Hari pertama <b>PKKMB-ku</b> adalah hari dimana keponakanku lahir</li>
+                            <li><b>Nature Lovers</b>, karna aku percaya <b>Nature Humble You</b></li>
+                        </ol>
+                    </p>
+                </div>
+        </div>
+
+        <script>
+            window.onload = function() {
+                alert("Selamat Datang di Little Story of Dewi ✨");
+            }
+        </script>
+
+        <div style="text-align:center; margin-top:20px;">
+            <button onclick="showFunFact()">Klik untuk Fun Fact 🎉</button>
+        </div>
+
+        <script>
+            function showFunFact() {
+                let facts = [
+                    "Aku punya anjing Dachshund 🐶",
+                    "Hari pertama PKKMB-ku sama dengan kelahiran keponakan ✨",
+                    "Aku pecinta alam 🌿 karena percaya Nature Humble You"
+                ];
+                let randomFact = facts[Math.floor(Math.random() * facts.length)];
+                alert(randomFact);
+            }
+        </script>
+
+        <br>
+
+    </body>
+</html>
