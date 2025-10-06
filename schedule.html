@@ -1,0 +1,204 @@
+<html>
+    <head>
+        <title>Dewi's Uni Schedule (Semester 3)</title>
+            <style>
+                body{
+                    color:black;
+                    background-color: lightskyblue;
+                }
+
+                h1{
+                    font-size: 45px;
+                    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                    text-align: center;
+                    color: lightgoldenrodyellow;
+                    text-shadow: 1px 1px 2px darkgoldenrod;
+                    margin: 0;
+                    padding-top: 10px;
+                    padding-bottom: 10px;
+                }
+
+                table, th, td{
+                    text-align: center;
+                    border: 2px solid black;
+                    background-color: lightgoldenrodyellow;
+                    table-layout: fixed;
+                    width: 100%;
+                    width: 150px;
+                    height: 20px;
+                    border-collapse: collapse;
+                    padding: 12px;
+                    margin-left: 100px;
+                    margin-right: 100px;
+                    margin-top: 20px;
+                }
+
+                table{
+                    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.5);
+                }
+
+                th{
+                    background-color: lightpink;
+                }
+
+                .strukdat{
+                    background-color: lightsalmon;
+                }
+                
+                .ielts{
+                    background-color: lightsalmon;
+                }
+
+                .kcb{
+                    background-color: lightsalmon;
+                }
+
+                .pemweb{
+                    background-color: lightsalmon;
+                }
+
+                .etprof{
+                    background-color: lightsalmon;
+                }
+
+                .mand{
+                    background-color: lightsalmon;
+                }
+
+                .basdat{
+                    background-color: lightsalmon;
+                }
+
+                .wirdig{
+                    background-color: lightsalmon;
+                }
+            </style>
+    </head>
+    <body>
+        <h1>Dewi's University Schedule</h1>
+
+        <table>
+            <tr>
+                <th>WAKTU</th>
+                <th>SENIN</th>
+                <th>SELASA</th>
+                <th>RABU</th>
+                <th>KAMIS</th>
+                <th>JUMAT</th>
+            </tr>
+
+            <tr>
+                <td><b>08:00 - 08:50</b></td>
+                <td></td>
+                <td></td>
+                <td class="strukdat" rowspan="3"><b>Struktur Data</b></td>
+                <td class="etprof" rowspan="2"><b>Etika Profesi</b></td>
+                <td class="basdat" rowspan="3"><b>Basis Data</b></td>
+            </tr>
+
+            <tr>
+                <td><b>08:50 - 09:40</b></td>
+                <td></td>
+                <td class="ielts" rowspan="2"><b>Ielts Preparation</b></td>
+            </tr>
+
+            <tr>
+                <td><b>09:40 - 10:30</b></td>
+                <td></td>
+                <td></td>
+            </tr>
+                
+            <tr>
+                <td><b>10:30 - 11:20</b></td>
+                <td></td>
+                <td></td>
+                <td class="kcb" rowspan="3"><b>Kecerdasan Buatan</b></td>
+                <td class="mand" rowspan="2"><b>Bahasa Mandarin Dasar (Percakapan)</b></td>
+                <td class="wirdig" rowspan="2"><b>Wirausaha Digital</b></td>
+            </tr>
+
+            <tr>
+                <td><b>11:20 - 12:10</b></td>
+                <td></td>
+                <td></td>
+            </tr>
+            
+            <tr>
+                <td><b>12:10 - 13:00</b></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            
+            <tr>
+                <td><b>13:00 - 13:50</b></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr>
+                <td><b>13:50 - 14:40</b></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+            
+            <tr>
+                <td><b>14:40 - 15:30</b></td>
+                <td></td>
+                <td></td>
+                <td class="pemweb" rowspan="3"><b>Pemrograman Web</b></td>
+                <td></td>
+                <td></td>
+            </tr>
+                
+            <tr>
+                <td><b>15:30 - 16:20</b></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+
+            <tr>
+                <td><b>16:20 - 17:10</b></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+            </tr>
+        </table>
+        
+        <script>
+            document.addEventListener("DOMContentLoaded", function() {
+                let cells = document.querySelectorAll("td");
+                cells.forEach(function(cell) {
+                    cell.addEventListener("mouseover", function() {
+                        this.style.backgroundColor = "lightgreen";
+                    });
+                    cell.addEventListener("mouseout", function() {
+                        this.style.backgroundColor = "";
+                    });
+                });
+            });
+        </script>
+
+        <div style="text-align: center; margin-top: 20px;">
+            <button onclick="goBack()">Kembali ke Story</button>
+        </div>
+
+        <script>
+            function goBack() {
+                window.location.href = "index.html";
+            }
+        </script>
+
+        <br>
+    </body>
+</html>
